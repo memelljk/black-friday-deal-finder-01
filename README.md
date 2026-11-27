@@ -1,3 +1,7 @@
+[![Black Friday Deal Finder](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/c/black-friday-deal-finder-01)
+[![Rank](https://make.fun/badge/black-friday-deal-finder-01/memelljk/black-friday-deal-finder-01/rank.svg)](https://make.fun/c/black-friday-deal-finder-01)
+[![Reward](https://make.fun/badge/black-friday-deal-finder-01/memelljk/black-friday-deal-finder-01/reward.svg)](https://make.fun/c/black-friday-deal-finder-01)
+
 # Friday Finds — Black Friday Deal Finder
 
 A fast, static Black Friday deal board: 55 deals from Amazon, Best Buy, Walmart, Target,
